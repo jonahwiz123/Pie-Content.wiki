@@ -1,8 +1,5 @@
 # Pricing Pie Content
 
-![Pricing Breakdown](https://piecontent.com/wp-content/uploads/2024/09/Pricing-Pie-Content-Pricing-Pie-Content-1-1.png)
-*UNLIMITED Signs are relegated content within our internal database. Custom generated signs may be subject to limits based on token usage and image generation limits
-
 ---
 
 | Plan           | Startup                | Professional         | Enterprise          |
@@ -23,6 +20,9 @@
 | **Dynamic High-Quality Image Sourcing** | No | 100 Queries/Day   | 300 Queries/Day     | UNLIMITED |
 
 ---
+
+![Pricing Breakdown](https://piecontent.com/wp-content/uploads/2024/09/Pricing-Pie-Content-Pricing-Pie-Content-1-1.png)
+*UNLIMITED Signs are relegated content within our internal database. Custom generated signs may be subject to limits based on token usage and image generation limits
 
 ### Token Usage Explained
 
@@ -60,3 +60,5 @@ The diagram illustrates how prompts are generated using Dynamic Generative Token
     - A 1.0x multiplier means regular consumption (1,000 tokens).
     - A 2.0x multiplier will double token consumption (2,000 tokens).
 3. After applying the multiplier, the prompt is processed by one of the AI models from different companies (Company A, B, or C), each with different pricing and token usage costs.
+
+![Example A](https://piecontent.com/wp-content/uploads/2024/09/Pricing-Pie-Content-Pricing-Pie-Content-3.png)
