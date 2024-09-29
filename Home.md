@@ -5,6 +5,6 @@ Welcome to the Pie-Content wiki!
 
 ## Directory:
 
-[### Home](https://github.com/jonahwiz123/Pie-Content/wiki/Home/)
+### [Home](https://github.com/jonahwiz123/Pie-Content/wiki/Home/)
 
-[### Tokens](https://github.com/jonahwiz123/Pie-Content/wiki/tokens/)
+### [Tokens](https://github.com/jonahwiz123/Pie-Content/wiki/tokens/)
