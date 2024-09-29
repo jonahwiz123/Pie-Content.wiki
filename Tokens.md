@@ -17,7 +17,7 @@
 | **Automated Signage Generation (Inventory/Invoices)** | No | No     | Yes                 |
 | **Inventory-Based User-Friendly Database**| No | No            | Yes                 |
 | **Bulk Sign Downloads** | No             | No                   | Yes                 |
-| **Dynamic High-Quality Image Sourcing** | No | 100 Queries/Day   | 300 Queries/Day     | UNLIMITED |
+| **Dynamic High-Quality Image Sourcing** | 100 Queries/Day   | 300 Queries/Day     | UNLIMITED |
 
 ---
 
